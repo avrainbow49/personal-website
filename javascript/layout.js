@@ -118,7 +118,6 @@ function headerHTML() {
           <span>hit counter</span>
 
           
-
           <a href="https://88x31.lol">
             <img src="https://88x31.lol/counter12.gif"
             alt="88x31 - Visitor counter" width="88" height="31" />
