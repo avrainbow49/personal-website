@@ -116,7 +116,9 @@ function headerHTML() {
       <aside class="right-sidebar">
         <div class="sidebar-section">
           <span>hit counter</span>
-          <script type="text/javascript" src="https://counter.websiteout.com/js/16/0/0/0"></script>
+
+          
+
           <a href="https://88x31.lol">
             <img src="https://88x31.lol/counter12.gif"
             alt="88x31 - Visitor counter" width="88" height="31" />
